@@ -1,0 +1,90 @@
+{
+  "total_records": 120,
+  "overall_score": 83.9,
+  "grade": "B",
+  "completeness_pct": 80.0,
+  "validity_pct": 85.8,
+  "uniqueness_pct": 87.5,
+  "records_with_issues": 40,
+  "clean_record_pct": 66.7,
+  "total_issues": 44,
+  "duplicate_groups": 15,
+  "records_to_merge": 15,
+  "auto_fixed_values": 76,
+  "auto_fixed_by_field": {
+    "state": 18,
+    "company": 15,
+    "email": 12,
+    "phone": 12,
+    "website": 10,
+    "first_name": 7,
+    "lifecycle_stage": 2
+  },
+  "field_fill_rate_pct": {
+    "first_name": 100.0,
+    "last_name": 95.0,
+    "email": 90.8,
+    "company": 97.5,
+    "state": 97.5,
+    "owner": 97.5
+  },
+  "issues_by_type": [
+    {
+      "issue": "Missing required field",
+      "severity": "High",
+      "count": 26
+    },
+    {
+      "issue": "Invalid phone",
+      "severity": "Low",
+      "count": 8
+    },
+    {
+      "issue": "Invalid email",
+      "severity": "High",
+      "count": 6
+    },
+    {
+      "issue": "Unknown lifecycle stage",
+      "severity": "Medium",
+      "count": 2
+    },
+    {
+      "issue": "Unrecognized state",
+      "severity": "Medium",
+      "count": 2
+    }
+  ],
+  "by_owner": [
+    {
+      "owner": "(Unassigned)",
+      "records": 3,
+      "issues": 4,
+      "clean_record_pct": 0.0
+    },
+    {
+      "owner": "Morgan Hale",
+      "records": 32,
+      "issues": 14,
+      "clean_record_pct": 62.5
+    },
+    {
+      "owner": "Taylor Reed",
+      "records": 25,
+      "issues": 9,
+      "clean_record_pct": 68.0
+    },
+    {
+      "owner": "Jordan Blake",
+      "records": 29,
+      "issues": 9,
+      "clean_record_pct": 69.0
+    },
+    {
+      "owner": "Sam Ortiz",
+      "records": 31,
+      "issues": 8,
+      "clean_record_pct": 74.2
+    }
+  ]
+}

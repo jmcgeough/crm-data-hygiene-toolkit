@@ -1,0 +1,31 @@
+row_index,duplicate_group,match_reason,is_survivor,record_id,first_name,last_name,email,company,owner
+0,DUP-001,Same email,True,100029,Liam,Nguyen,liam.nguyen@pacificcrest.example,Pacific Crest Labs,Morgan Hale
+12,DUP-001,Same email,False,100030,Liam,Nguyen,liam.nguyen@pacificcrest.example,Pacific Crest Labs,Taylor Reed
+4,DUP-002,Same email,True,100016,Lucas,Reyes,lucas.reyes@bluefindx.example,Bluefin Diagnostics,Jordan Blake
+39,DUP-002,Same email,False,100017,Lucas,Reyes,lucas.reyes@bluefindx.example,Bluefin Diagnostics,Sam Ortiz
+7,DUP-003,Same name and company,False,100112,Grace,Lopez,,Northwind Bio,Sam Ortiz
+116,DUP-003,Same name and company,True,100111,Grace,Lopez,grace.lopez@northwindbio.example,Northwind Bio,Sam Ortiz
+13,DUP-004,Same email,True,100094,Grace,Price,grace.price@bluefindx.example,Bluefin Diagnostics,Sam Ortiz
+37,DUP-004,Same email,False,100093,Grace,Price,grace.price@bluefindx.example,Bluefin Diagnostics,Morgan Hale
+16,DUP-005,Same name and company,False,100091,Grace,Kim,,Silverline Benefits,Jordan Blake
+47,DUP-005,Same name and company,True,100090,Grace,Kim,grace.kim@silverline.example,Silverline Benefits,Taylor Reed
+17,DUP-006,Same name and company,False,100073,Ryan,Patel,,Silverline Benefits,Morgan Hale
+18,DUP-006,Same name and company,True,100072,Ryan,Patel,ryan.patel@silverline.example,Silverline Benefits,Morgan Hale
+28,DUP-007,Same email,False,100062,Leah,Murphy,leah.murphy@silverline.example,Silverline Benefits,
+61,DUP-007,Same email,True,100063,Leah,Murphy,leah.murphy@silverline.example,Silverline Benefits,Jordan Blake
+29,DUP-008,Same name and company,False,100033,Ethan,Ward,,Northwind Bio,Jordan Blake
+65,DUP-008,Same name and company,True,100032,Ethan,Ward,ethan.ward@northwindbio.example,Northwind Bio,Taylor Reed
+30,DUP-009,Same name and company,False,100103,Zoe,Khan,,Bluefin Diagnostics,Morgan Hale
+106,DUP-009,Same name and company,True,100102,Zoe,Khan,zoe.khan@bluefindx.example,Bluefin Diagnostics,Morgan Hale
+33,DUP-010,Same email,True,100068,Maya,Chen,maya.chen@cedargrove.example,Cedar Grove Insurance,Sam Ortiz
+35,DUP-010,Same email,False,100067,Maya,Chen,maya.chen@cedargrove.example,Cedar Grove Insurance,Jordan Blake
+41,DUP-011,Same name and company,True,100056,Hannah,Schmidt,hannah.schmidt@northwindbio.example,Northwind Bio,Taylor Reed
+112,DUP-011,Same name and company,False,100057,Hannah,Schmidt,,Northwind Bio,Morgan Hale
+44,DUP-012,Same email,True,100047,Hannah,Rossi,hannah.rossi@silverline.example,Silverline Benefits,Jordan Blake
+94,DUP-012,Same email,False,100048,Hannah,Rossi,hannah.rossi@silverline.example,Silverline Benefits,Morgan Hale
+45,DUP-013,Same email,True,100097,Marcus,Ward,marcus.ward@cedargrove.example,Cedar Grove Insurance,Taylor Reed
+73,DUP-013,Same email,False,100096,Marcus,Ward,marcus.ward@cedargrove.example,Cedar Grove Insurance,Morgan Hale
+82,DUP-014,Same email,True,100006,Mateo,Garcia,mateo.garcia@bluefindx.example,Bluefin Diagnostics,Sam Ortiz
+96,DUP-014,Same email,False,100005,Mateo,Garcia,mateo.garcia@bluefindx.example,Bluefin Diagnostics,Sam Ortiz
+89,DUP-015,Same name and company,True,100079,Grace,Ito,,Brightpath Learning,Jordan Blake
+118,DUP-015,Same name and company,False,100080,Grace,Ito,,Brightpath Learning,Morgan Hale
