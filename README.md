@@ -74,7 +74,7 @@ Running the tool writes these to `output/`:
 ## Quick start
 
 ```bash
-git clone https://github.com/Jmcgeoigh/crm-data-hygiene-toolkit.git
+git clone https://github.com/Jmcgeough/crm-data-hygiene-toolkit.git
 cd crm-data-hygiene-toolkit
 pip install -r requirements.txt
 
