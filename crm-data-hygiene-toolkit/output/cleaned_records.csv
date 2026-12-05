@@ -1,0 +1,121 @@
+record_id,first_name,last_name,email,phone,company,website,state,owner,lifecycle_stage,created_date,domain,dq_issues,duplicate_group,keep_record
+100029,Liam,Nguyen,liam.nguyen@pacificcrest.example,(853) 468-3647,Pacific Crest Labs,https://www.pacificcrest.example,CO,Morgan Hale,Opportunity,2025-05-14,pacificcrest.example,,DUP-001,True
+100055,Chloe,Price,chloe.price@redwoodtx.example,(677) 646-5397,Redwood Therapeutics,https://www.redwoodtx.example,CT,Sam Ortiz,Subscriber,2026-05-11,redwoodtx.example,,,True
+100049,Liam,Silva,liam.silva@granitepeak.example,(417) 665-6355,Granite Peak Software,https://www.granitepeak.example,CT,Morgan Hale,MQL,2025-12-02,granitepeak.example,,,True
+100095,Hannah,Bennett,hannah.bennett@pacificcrest.example,(961) 913-9850,Pacific Crest Labs,https://www.pacificcrest.example,IL,Sam Ortiz,SQL,2026-11-18,pacificcrest.example,,,True
+100016,Lucas,Reyes,lucas.reyes@bluefindx.example,(273) 924-1964,Bluefin Diagnostics,https://www.bluefindx.example,MA,Jordan Blake,Subscriber,2025-01-08,bluefindx.example,,DUP-002,True
+100052,Ethan,,ethan.price@lakeshore.example,(368) 518-2771,Lakeshore Logistics,https://www.lakeshore.example,FL,Jordan Blake,MQL,2025-04-28,lakeshore.example,Missing required field,,True
+100002,Marcus,Nguyen,marcus.nguyen@redwoodtx.example,(934) 865-9928,Redwood Therapeutics,https://www.redwoodtx.example,IL,Sam Ortiz,SQL,2025-07-23,redwoodtx.example,,,True
+100112,Grace,Lopez,,(347) 779-7566,Northwind Bio,https://www.northwindbio.example,NY,Sam Ortiz,Customer,2025-07-05,northwindbio.example,Missing required field,DUP-003,False
+100066,Ethan,Foster,ethan.foster@harborlight.example,203-618-8381 ext 12,Harbor Light Analytics,https://www.harborlight.example,FL,Morgan Hale,MQL,2025-06-10,harborlight.example,Invalid phone,,True
+100109,Noah,Lopez,noah.lopez@redwoodtx.example,(318) 980-5564,Redwood Therapeutics,https://www.redwoodtx.example,FL,Sam Ortiz,SQL,2026-01-12,redwoodtx.example,,,True
+100015,Sofia,Murphy,,(866) 582-8177,Granite Peak Software,https://www.granitepeak.example,NC,Morgan Hale,Subscriber,2026-11-19,granitepeak.example,Missing required field,,True
+100054,Ava,Ward,ava.ward@silverline.example,(644) 570-8532,Silverline Benefits,https://www.silverline.example,TX,Morgan Hale,Lead,2025-04-19,silverline.example,,,True
+100030,Liam,Nguyen,liam.nguyen@pacificcrest.example,(853) 468-3647,Pacific Crest Labs,https://www.pacificcrest.example,CO,Taylor Reed,Opportunity,2025-05-14,pacificcrest.example,,DUP-001,False
+100094,Grace,Price,grace.price@bluefindx.example,,Bluefin Diagnostics,https://www.bluefindx.example,WA,Sam Ortiz,Subscriber,2026-10-26,bluefindx.example,,DUP-004,True
+100043,Ryan,Bennett,ryan.bennett@summitridge.example,(661) 465-5050,Summit Ridge Health,https://www.summitridge.example,WA,Morgan Hale,Customer,2026-05-02,summitridge.example,,,True
+100001,Noah,Nguyen,noah.nguyen@brightpath.example,(451) 428-3286,Brightpath Learning,https://www.brightpath.example,NY,Jordan Blake,Opportunity,2025-10-09,brightpath.example,,,True
+100091,Grace,Kim,,(345) 972-4696,Silverline Benefits,https://www.silverline.example,IL,Jordan Blake,Subscriber,2025-03-19,silverline.example,Missing required field,DUP-005,False
+100073,Ryan,Patel,,(523) 458-6296,Silverline Benefits,https://www.silverline.example,NY,Morgan Hale,Opportunity,2025-04-01,silverline.example,Missing required field,DUP-006,False
+100072,Ryan,Patel,ryan.patel@silverline.example,(523) 458-6296,Silverline Benefits,https://www.silverline.example,NY,Morgan Hale,Opportunity,2025-04-01,silverline.example,,DUP-006,True
+100028,Ryan,Johnson,ryan.johnson@cedargrove.example,(820) 415-6617,Cedar Grove Insurance,https://www.cedargrove.example,Boston,Taylor Reed,Opportunity,2025-10-16,cedargrove.example,Unrecognized state,,True
+100089,Sofia,Johnson,sofia.johnson@redwoodtx.example,(744) 713-5465,Redwood Therapeutics,https://www.redwoodtx.example,TX,Taylor Reed,SQL,2026-01-10,redwoodtx.example,,,True
+100031,Diego,Johnson,diego.johnson@northwindbio.example,,Northwind Bio,https://www.northwindbio.example,MA,Sam Ortiz,Customer,2025-11-12,northwindbio.example,,,True
+100086,Zoe,Murphy,zoe.murphy@bluefindx.example,(695) 309-4886,Bluefin Diagnostics,https://www.bluefindx.example,IL,Taylor Reed,Opportunity,2026-01-29,bluefindx.example,,,True
+100021,Liam,Rossi,liam.rossi@granitepeak.example,(600) 471-8454,Granite Peak Software,https://www.granitepeak.example,WA,Morgan Hale,Customer,2025-01-03,granitepeak.example,,,True
+100013,Nina,Nguyen,nina.nguyen@,(701) 219-2832,Lakeshore Logistics,https://www.lakeshore.example,CT,Taylor Reed,Lead,2025-11-28,lakeshore.example,Invalid email,,True
+100018,Ryan,Johnson,ryan.johnson@brightpath.example,(791) 684-4981,Brightpath Learning,https://www.brightpath.example,,,Lead,2026-08-08,brightpath.example,Missing required field,,True
+100035,Hannah,,hannah.foster@pacificcrest.example,(319) 467-3925,Pacific Crest Labs,https://www.pacificcrest.example,FL,Taylor Reed,Subscriber,2025-01-29,pacificcrest.example,Missing required field,,True
+100003,Chloe,Johnson,chloe.johnson@bluefindx.example,(305) 294-7224,Bluefin Diagnostics,https://www.bluefindx.example,NY,Taylor Reed,MQL,2025-12-11,bluefindx.example,,,True
+100062,Leah,Murphy,leah.murphy@silverline.example,(652) 548-4020,Silverline Benefits,https://www.silverline.example,CA,,SQL,2026-05-06,silverline.example,Missing required field,DUP-007,False
+100033,Ethan,Ward,,(955) 540-7745,Northwind Bio,https://www.northwindbio.example,MA,Jordan Blake,Lead,2025-07-03,northwindbio.example,Missing required field,DUP-008,False
+100103,Zoe,Khan,,(245) 944-9543,Bluefin Diagnostics,https://www.bluefindx.example,WA,Morgan Hale,Customer,2026-09-22,bluefindx.example,Missing required field,DUP-009,False
+100026,Grace,Garcia,grace.garcia@northwindbio.example,(837) 776-2638,Northwind Bio,https://www.northwindbio.example,NY,Sam Ortiz,Opportunity,2026-04-15,northwindbio.example,,,True
+100085,Zoe,Murphy,zoe.murphy@orchardvalley.example,(362) 275-8237,Orchard Valley Foods,https://www.orchardvalley.example,CT,Taylor Reed,Customer,2026-07-14,orchardvalley.example,,,True
+100068,Maya,Chen,maya.chen@cedargrove.example,(804) 877-4241,Cedar Grove Insurance,https://www.cedargrove.example,IL,Sam Ortiz,Opportunity,2026-10-03,cedargrove.example,,DUP-010,True
+100038,Ryan,Johnson,ryan.johnson@bluefindx.example,(881) 588-3851,Bluefin Diagnostics,https://www.bluefindx.example,FL,Taylor Reed,SQL,2026-03-07,bluefindx.example,,,True
+100067,Maya,Chen,maya.chen@cedargrove.example,(804) 877-4241,Cedar Grove Insurance,https://www.cedargrove.example,IL,Jordan Blake,Opportunity,2026-10-03,cedargrove.example,,DUP-010,False
+100045,Diego,Patel,diego.patel@bluefindx.example,,Bluefin Diagnostics,https://www.bluefindx.example,FL,Morgan Hale,SQL,2026-03-07,bluefindx.example,,,True
+100093,Grace,Price,grace.price@bluefindx.example,,Bluefin Diagnostics,https://www.bluefindx.example,WA,Morgan Hale,Subscriber,2026-10-26,bluefindx.example,,DUP-004,False
+100051,Marcus,Johnson,marcus.johnson@bluefindx.example,(685) 885-2874,Bluefin Diagnostics,https://www.bluefindx.example,FL,Sam Ortiz,SQL,2025-05-10,bluefindx.example,,,True
+100017,Lucas,Reyes,lucas.reyes@bluefindx.example,(273) 924-1964,Bluefin Diagnostics,https://www.bluefindx.example,MA,Sam Ortiz,Subscriber,2025-01-08,bluefindx.example,,DUP-002,False
+100064,Priya,Reyes,priya.reyes@cedargrove.example,4553217,Cedar Grove Insurance,https://www.cedargrove.example,FL,Sam Ortiz,Opportunity,2025-03-29,cedargrove.example,Invalid phone,,True
+100056,Hannah,Schmidt,hannah.schmidt@northwindbio.example,5333868,Northwind Bio,https://www.northwindbio.example,MA,Taylor Reed,MQL,2026-05-22,northwindbio.example,Invalid phone,DUP-011,True
+100106,Sofia,,sofia.ward@silverline.example,(624) 547-8430,Silverline Benefits,https://www.silverline.example,IL,Morgan Hale,Customer,2025-08-22,silverline.example,Missing required field,,True
+100007,Ethan,Bennett,ethan.bennett@granitepeak.example,(856) 904-4598,Granite Peak Software,https://www.granitepeak.example,CT,Jordan Blake,Lead,2025-10-04,granitepeak.example,,,True
+100047,Hannah,Rossi,hannah.rossi@silverline.example,(838) 746-1441,Silverline Benefits,https://www.silverline.example,IL,Jordan Blake,Subscriber,2025-05-11,silverline.example,,DUP-012,True
+100097,Marcus,Ward,marcus.ward@cedargrove.example,(907) 579-4559,Cedar Grove Insurance,https://www.cedargrove.example,CO,Taylor Reed,Lead,2025-02-03,cedargrove.example,,DUP-013,True
+100053,Leah,Chen,,(901) 814-2983,Harbor Light Analytics,https://www.harborlight.example,FL,Jordan Blake,MQL,2025-11-05,harborlight.example,Missing required field,,True
+100090,Grace,Kim,grace.kim@silverline.example,(345) 972-4696,Silverline Benefits,https://www.silverline.example,IL,Taylor Reed,Subscriber,2025-03-19,silverline.example,,DUP-005,True
+100115,Nina,Murphy,nina.murphy@northwindbio.example,(605) 813-1897,Northwind Bio,https://www.northwindbio.example,CA,Sam Ortiz,MQL,2025-08-14,northwindbio.example,,,True
+100004,Zoe,Foster,zoe.foster@harborlight.example,(281) 765-5803,Harbor Light Analytics,https://www.harborlight.example,FL,Taylor Reed,Opportunity,2026-01-23,harborlight.example,,,True
+100108,Noah,Ward,noah.ward@pacificcrest.example,(969) 633-1842,Pacific Crest Labs,https://www.pacificcrest.example,WA,Taylor Reed,MQL,2026-11-13,pacificcrest.example,,,True
+100084,Ethan,Rossi,ethan.rossi@@summitridge.example,(825) 591-4945,Summit Ridge Health,https://www.summitridge.example,CO,Sam Ortiz,Lead,2025-03-22,summitridge.example,Invalid email,,True
+100022,Ryan,Ito,ryan.ito@summitridge.example,(504) 422-1958,Summit Ridge Health,https://www.summitridge.example,FL,Jordan Blake,sales qualified,2025-07-14,summitridge.example,Unknown lifecycle stage,,True
+100087,Leah,Patel,leah.patel@lakeshore.example,(494) 994-4770,Lakeshore Logistics,https://www.lakeshore.example,FL,Taylor Reed,Lead,2026-05-24,lakeshore.example,,,True
+100027,Ethan,Bennett,ethan.bennett@redwoodtx.example,(827) 869-9666,Redwood Therapeutics,https://www.redwoodtx.example,CA,Taylor Reed,Customer,2025-11-06,redwoodtx.example,,,True
+100119,Grace,Chen,grace.chen@pacificcrest.example,(279) 722-2868,Pacific Crest Labs,https://www.pacificcrest.example,NC,Sam Ortiz,MQL,2025-06-22,pacificcrest.example,,,True
+100019,Liam,Kim,liam.kim@northwindbio.example,(946) 547-2790,,https://www.northwindbio.example,MA,Sam Ortiz,Lead,2026-02-17,northwindbio.example,Missing required field,,True
+100059,Owen,Ito,owen.ito@redwoodtx.example,(553) 635-6419,Redwood Therapeutics,https://www.redwoodtx.example,CT,Morgan Hale,MQL,2026-06-28,redwoodtx.example,,,True
+100024,Leah,Chen,leah.chen@lakeshore.example,,,https://www.lakeshore.example,IL,Taylor Reed,MQL,2026-09-01,lakeshore.example,Missing required field,,True
+100070,Chloe,Nguyen,chloe.nguyen@@harborlight.example,(891) 789-1339,Harbor Light Analytics,https://www.harborlight.example,WA,Jordan Blake,Lead,2025-08-23,harborlight.example,Invalid email,,True
+100100,Priya,Johnson,priya.johnson@redwoodtx.example,(379) 312-1422,Redwood Therapeutics,https://www.redwoodtx.example,TX,Jordan Blake,MQL,2025-09-14,redwoodtx.example,,,True
+100063,Leah,Murphy,leah.murphy@silverline.example,(652) 548-4020,Silverline Benefits,https://www.silverline.example,CA,Jordan Blake,SQL,2026-05-06,silverline.example,,DUP-007,True
+100034,Lucas,Okafor,lucas.okafor@silverline.example,(513) 433-4652,Silverline Benefits,https://www.silverline.example,CA,Sam Ortiz,SQL,2025-12-25,silverline.example,,,True
+100069,Noah,,noah.bennett@brightpath.example,(917) 612-5460,Brightpath Learning,https://www.brightpath.example,NC,Morgan Hale,SQL,2025-11-08,brightpath.example,Missing required field,,True
+100110,Marcus,Price,marcus.price@orchardvalley.example,(771) 226-5381,Orchard Valley Foods,https://www.orchardvalley.example,CA,Sam Ortiz,MQL,2026-10-21,orchardvalley.example,,,True
+100032,Ethan,Ward,ethan.ward@northwindbio.example,(955) 540-7745,Northwind Bio,https://www.northwindbio.example,MA,Taylor Reed,Lead,2025-07-03,northwindbio.example,,DUP-008,True
+100092,Owen,Silva,owen.silva@lakeshore.example,(854) 580-2775,Lakeshore Logistics,https://www.lakeshore.example,MA,Morgan Hale,Subscriber,2026-01-26,lakeshore.example,,,True
+100023,Nina,Rossi,nina.rossi@northwindbio.example,(283) 390-2122,Northwind Bio,https://www.northwindbio.example,FL,Jordan Blake,Customer,2026-06-05,northwindbio.example,,,True
+100105,Hannah,Price,hannah.price@redwoodtx.example,(665) 717-8048,Redwood Therapeutics,https://www.redwoodtx.example,NY,Jordan Blake,Customer,2025-10-29,redwoodtx.example,,,True
+100011,Ryan,Nguyen,ryan.nguyen@orchardvalley.example,(899) 749-5371,Orchard Valley Foods,https://www.orchardvalley.example,CT,Jordan Blake,MQL,2025-04-28,orchardvalley.example,,,True
+100044,Grace,Schmidt,grace.schmidt@redwoodtx.example,(342) 354-4788,Redwood Therapeutics,https://www.redwoodtx.example,,Sam Ortiz,Customer,2025-03-24,redwoodtx.example,Missing required field,,True
+100014,Ryan,Johnson,ryan.johnson@summitridge.example,(687) 762-3705,Summit Ridge Health,https://www.summitridge.example,WA,Morgan Hale,Lead,2026-11-07,summitridge.example,,,True
+100120,Ethan,Price,ethan.price@summitridge.example,(278) 381-9095,Summit Ridge Health,https://www.summitridge.example,CO,Morgan Hale,Customer,2026-11-03,summitridge.example,,,True
+100096,Marcus,Ward,marcus.ward@cedargrove.example,(907) 579-4559,Cedar Grove Insurance,https://www.cedargrove.example,CO,Morgan Hale,Lead,2025-02-03,cedargrove.example,,DUP-013,False
+100114,Diego,Ito,diego.ito@lakeshore.example,(625) 479-4531,Lakeshore Logistics,https://www.lakeshore.example,NC,Jordan Blake,MQL,2026-03-29,lakeshore.example,,,True
+100088,Priya,,priya.kim@orchardvalley.example,(241) 516-8222,Orchard Valley Foods,https://www.orchardvalley.example,CA,Taylor Reed,Customer,2026-10-24,orchardvalley.example,Missing required field,,True
+100117,Owen,Garcia,owen.garcia@granitepeak.example,(647) 219-8532,Granite Peak Software,https://www.granitepeak.example,NY,Taylor Reed,Opportunity,2025-02-13,granitepeak.example,,,True
+100078,Ryan,Hughes,ryan.hughes@silverline.example,(394) 914-4912,Silverline Benefits,https://www.silverline.example,FL,Morgan Hale,Lead,2025-11-26,silverline.example,,,True
+100118,Hannah,Nguyen,hannah.nguyen@pacificcrest.example,,Pacific Crest Labs,https://www.pacificcrest.example,NYC,Morgan Hale,Subscriber,2025-06-25,pacificcrest.example,Unrecognized state,,True
+100025,Leah,Chen,,,,https://www.lakeshore.example,IL,Taylor Reed,MQL,2026-09-01,lakeshore.example,Missing required field,,True
+100074,Liam,Okafor,liam.okafor@redwoodtx.example,,Redwood Therapeutics,https://www.redwoodtx.example,CO,Jordan Blake,Lead,2026-01-06,redwoodtx.example,,,True
+100098,Chloe,Okafor,chloe.okafor@harborlight.example,(294) 878-4475,Harbor Light Analytics,https://www.harborlight.example,FL,Jordan Blake,Subscriber,2026-04-11,harborlight.example,,,True
+100006,Mateo,Garcia,mateo.garcia@bluefindx.example,590-484-8428 ext 12,Bluefin Diagnostics,https://www.bluefindx.example,CT,Sam Ortiz,MQL,2025-04-14,bluefindx.example,Invalid phone,DUP-014,True
+100071,Caleb,Garcia,caleb.garcia@silverline.example,619-541-6260 ext 12,Silverline Benefits,https://www.silverline.example,NY,Sam Ortiz,MQL,2025-12-23,silverline.example,Invalid phone,,True
+100075,Caleb,Kim,caleb.kim@northwindbio.example,(824) 445-3594,Northwind Bio,https://www.northwindbio.example,WA,Jordan Blake,Opportunity,2026-10-08,northwindbio.example,,,True
+100099,Priya,Reyes,priya.reyes@bluefindx.example,(984) 767-4394,Bluefin Diagnostics,https://www.bluefindx.example,FL,Sam Ortiz,MQL,2025-03-12,bluefindx.example,,,True
+100050,Chloe,Garcia,chloe.garcia@silverline.example,(968) 752-1853,Silverline Benefits,https://www.silverline.example,CT,Sam Ortiz,Customer,2025-01-20,silverline.example,,,True
+100107,Priya,Ito,priya.ito@harborlight.example,(288) 295-8075,Harbor Light Analytics,https://www.harborlight.example,NY,Taylor Reed,Lead,2025-04-04,harborlight.example,,,True
+100077,Chloe,Ward,chloe.ward@pacificcrest.example,(474) 202-5634,Pacific Crest Labs,https://www.pacificcrest.example,,Morgan Hale,Lead,2026-06-04,pacificcrest.example,Missing required field,,True
+100079,Grace,Ito,,(596) 879-3492,Brightpath Learning,https://www.brightpath.example,CO,Jordan Blake,Lead,2026-01-26,brightpath.example,Missing required field,DUP-015,True
+100012,Chloe,Khan,chloe.khan@summitridge.example,(309) 840-5889,Summit Ridge Health,https://www.summitridge.example,NC,Sam Ortiz,Lead,2026-06-04,summitridge.example,,,True
+100083,Zoe,Rossi,zoe.rossi@brightpath.example,(230) 247-6314,Brightpath Learning,https://www.brightpath.example,CA,Taylor Reed,MQL,2025-11-03,brightpath.example,,,True
+100101,Grace,Nguyen,grace.nguyen@summitridge.example,,Summit Ridge Health,https://www.summitridge.example,NC,Jordan Blake,Customer,2025-09-29,summitridge.example,,,True
+100037,Sofia,Lopez,sofia.lopez@granitepeak.example,(881) 538-6143,Granite Peak Software,https://www.granitepeak.example,NY,,Opportunity,2025-03-13,granitepeak.example,Missing required field,,True
+100048,Hannah,Rossi,hannah.rossi@silverline.example,(838) 746-1441,Silverline Benefits,https://www.silverline.example,IL,Morgan Hale,Subscriber,2025-05-11,silverline.example,,DUP-012,False
+100104,Diego,Kim,diego.kim@silverline.example,(276) 282-6277,Silverline Benefits,https://www.silverline.example,FL,Sam Ortiz,Subscriber,2026-03-31,silverline.example,,,True
+100005,Mateo,Garcia,mateo.garcia@bluefindx.example,590-484-8428 ext 12,Bluefin Diagnostics,https://www.bluefindx.example,CT,Sam Ortiz,MQL,2025-04-14,bluefindx.example,Invalid phone,DUP-014,False
+100058,Ryan,Chen,ryan.chen@brightpath.example,(862) 928-9041,Brightpath Learning,https://www.brightpath.example,CO,Jordan Blake,Subscriber,2026-05-03,brightpath.example,,,True
+100060,Noah,Foster,noah.foster@brightpath.example,(397) 421-8933,Brightpath Learning,https://www.brightpath.example,WA,Taylor Reed,Subscriber,2025-07-09,brightpath.example,,,True
+100040,Marcus,Schmidt,marcus.schmidt@harborlight.example,(889) 517-4680,Harbor Light Analytics,https://www.harborlight.example,MA,Sam Ortiz,MQL,2025-08-29,harborlight.example,,,True
+100010,Liam,Kim,liam.kim@summitridge.example,(364) 896-7916,Summit Ridge Health,https://www.summitridge.example,FL,Jordan Blake,SQL,2026-10-05,summitridge.example,,,True
+100065,Mateo,Reyes,mateo.reyes@lakeshore.example,(825) 957-2625,Lakeshore Logistics,https://www.lakeshore.example,MA,Sam Ortiz,MQL,2025-03-03,lakeshore.example,,,True
+100046,Diego,,diego.foster@brightpath.example,(818) 425-8999,Brightpath Learning,https://www.brightpath.example,MA,Taylor Reed,SQL,2026-07-14,brightpath.example,Missing required field,,True
+100008,Hannah,Silva,hannah.silva@harborlight.example,(781) 935-6155,Harbor Light Analytics,https://www.harborlight.example,MA,Morgan Hale,SQL,2025-08-05,harborlight.example,,,True
+100076,Priya,Ito,priya.ito@brightpath.example,(722) 922-5479,Brightpath Learning,https://www.brightpath.example,IL,Morgan Hale,SQL,2025-10-26,brightpath.example,,,True
+100036,Diego,Price,diego.price@redwoodtx.example,(595) 790-4114,Redwood Therapeutics,https://www.redwoodtx.example,WA,Jordan Blake,Customer,2025-04-29,redwoodtx.example,,,True
+100102,Zoe,Khan,zoe.khan@bluefindx.example,(245) 944-9543,Bluefin Diagnostics,https://www.bluefindx.example,WA,Morgan Hale,Customer,2026-09-22,bluefindx.example,,DUP-009,True
+100039,Leah,Price,leah.price@orchardvalley.example,6776528,Orchard Valley Foods,https://www.orchardvalley.example,MA,Morgan Hale,Customer,2025-11-26,orchardvalley.example,Invalid phone,,True
+100116,Chloe,Murphy,chloe.murphy@pacificcrest.example,(208) 709-8055,Pacific Crest Labs,https://www.pacificcrest.example,TX,Sam Ortiz,SQL,2025-05-03,pacificcrest.example,,,True
+100113,Diego,Bennett,diego.bennett@pacificcrest.example,(579) 519-6314,Pacific Crest Labs,https://www.pacificcrest.example,FL,Jordan Blake,Subscriber,2025-06-11,pacificcrest.example,,,True
+100061,Owen,Rossi,owen.rossi@,(926) 746-3073,Cedar Grove Insurance,https://www.cedargrove.example,WA,Jordan Blake,Subscriber,2025-01-15,cedargrove.example,Invalid email,,True
+100009,Priya,Silva,priya.silva@summitridge.example,(963) 774-9830,Summit Ridge Health,https://www.summitridge.example,WA,Morgan Hale,Opportunity,2025-09-10,summitridge.example,,,True
+100057,Hannah,Schmidt,,5333868,Northwind Bio,https://www.northwindbio.example,MA,Morgan Hale,MQL,2026-05-22,northwindbio.example,Invalid phone; Missing required field,DUP-011,False
+100020,Lucas,Garcia,lucas.garciaatsilverline.example,(301) 251-9856,Silverline Benefits,https://www.silverline.example,CA,Jordan Blake,Lead,2026-07-18,silverline.example,Invalid email,,True
+100041,Leah,Okafor,leah.okafor@brightpath.example,(707) 609-4997,Brightpath Learning,https://www.brightpath.example,TX,Jordan Blake,Subscriber,2026-01-29,brightpath.example,,,True
+100081,Priya,Ward,priya.ward@orchardvalley.example,(277) 680-5342,Orchard Valley Foods,https://www.orchardvalley.example,CT,Morgan Hale,Customer,2025-06-08,orchardvalley.example,,,True
+100111,Grace,Lopez,grace.lopez@northwindbio.example,(347) 779-7566,Northwind Bio,https://www.northwindbio.example,NY,Sam Ortiz,Customer,2025-07-05,northwindbio.example,,DUP-003,True
+100042,Nina,Bennett,nina.bennett@northwindbio,(456) 324-8478,Northwind Bio,https://www.northwindbio.example,TX,Morgan Hale,Hot!!,2026-07-25,northwindbio.example,Invalid email; Unknown lifecycle stage,,True
+100080,Grace,Ito,,(596) 879-3492,Brightpath Learning,https://www.brightpath.example,CO,Morgan Hale,Lead,2026-01-26,brightpath.example,Missing required field,DUP-015,False
+100082,Grace,Ito,grace.ito@redwoodtx.example,(833) 270-4846,Redwood Therapeutics,https://www.redwoodtx.example,WA,Sam Ortiz,Customer,2025-02-06,redwoodtx.example,,,True
